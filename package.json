@@ -1,0 +1,17 @@
+{
+  "name": "fotolibro-studio",
+  "version": "15.8.0-final-github",
+  "private": true,
+  "description": "Editor offline de fotolibros con diseño editorial premium, drag and drop real, revisión de imprenta y GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/smoke.mjs"
+  },
+  "keywords": [
+    "photobook",
+    "offline",
+    "pwa",
+    "github-pages"
+  ],
+  "license": "MIT"
+}
